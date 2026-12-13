@@ -82,7 +82,7 @@ Use a hybrid story structure:
 
 5. Experience
    - Use the latest Notion v5 experience:
-     - Data Scientist, Elunic GmbH, December 2025 - Present
+     - Data Scientist, industrial computer vision, December 2025 - Present
      - Freelance AI Engineer, Upwork, 2025 - Present
      - Software Engineer, Emumba, March 2022 - November 2022
      - Managing Partner, Floreat Enterprises, 2020 - 2025

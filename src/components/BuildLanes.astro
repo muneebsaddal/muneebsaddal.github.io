@@ -7,7 +7,7 @@ import { siteConfig } from "../config";
     <h2 class="text-base font-semibold text-white">systems</h2>
   </div>
 
-  <div class="grid gap-4 md:grid-cols-2">
+  <div class="grid gap-4 md:grid-cols-3">
     {
       siteConfig.buildLanes.map((lane) => (
         <article class="card p-5">
@@ -27,13 +27,13 @@ import { siteConfig } from "../config";
             ))}
           </ul>
 
-          <div class="mt-5 flex flex-wrap gap-2">
+          {lane.stack.length > 0 && <div class="mt-5 flex flex-wrap gap-2">
             {lane.stack.map((item) => (
               <span class="chip">
                 {item}
               </span>
             ))}
-          </div>
+          </div>}
         </article>
       ))
     }
